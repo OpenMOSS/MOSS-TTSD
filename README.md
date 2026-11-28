@@ -6,7 +6,8 @@
     <img src="asset/OpenMOSS_Logo.svg" alt="OpenMOSS Logo" width="300">
     <p>
     </p>
-    <a href="https://mosi.cn/models/moss-ttsd"><img src="https://img.shields.io/badge/Blog-Read%20More-green" alt="blog"></a>
+    <a href="https://www.moss-ai.com/models/moss-ttsd"><img src="https://img.shields.io/badge/MOSS%20AI-Website-blue?logo=internet-explorer" alt="MOSS AI Website"></a>
+    <a href="https://platform.moss.cn/en/docs/scenarios/dialogue"><img src="https://img.shields.io/badge/MOSS%20API-Docs-00A3FF?logo=fastapi" alt="MOSS API Docs"></a>
     <a href="https://arxiv.org/abs/2603.19739"><img src="https://img.shields.io/badge/Paper-2603.19739%20-red" alt="paper"></a>
     <a href="https://huggingface.co/OpenMOSS-Team/MOSS-TTSD-v1.0"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20MOSS%20TTSD%20-v1.0-yellow" alt="MOSS-TTSD-v1.0"></a>
      <a href="https://huggingface.co/spaces/OpenMOSS-Team/MOSS-TTSD"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Huggingface%20%20-space-orange" alt="MOSS-TTSD-space"></a>
@@ -22,6 +23,8 @@
 # MOSS-TTSD🪐
 
 [English](README.md) | [简体中文](README_zh.md)
+
+**MOSS-TTSD** is an open-source long-form spoken dialogue generation model released by [MOSS AI](https://www.moss-ai.com/) and [OpenMOSS](https://openmoss.ai/).
 
 <!-- **MOSS-TTSD** is a long-form spoken dialogue generation model that enables highly expressive multi-party conversational speech synthesis across multiple languages. It supports continuous long-duration generation, flexible multi-speaker dialogue control, and state-of-the-art zero-shot voice cloning with only short reference audio. MOSS-TTSD is designed for real-world long-form content creation, including podcasts, audiobook, sports and esports commentary, dubbing, crosstalk, and entertainment scenarios. （about）-->
 

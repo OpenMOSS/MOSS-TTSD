@@ -6,8 +6,9 @@
     <img src="asset/OpenMOSS_Logo.svg" alt="OpenMOSS Logo" width="300">
     <p>
     </p>
-    <a href="https://www.open-moss.com/cn/moss-ttsd/"><img src="https://img.shields.io/badge/博客-阅读更多-green" alt="blog"></a>
-    <a href="https://www.open-moss.com/en/moss-ttsd/"><img src="https://img.shields.io/badge/Paper-Coming%20Soon-orange" alt="paper"></a>
+    <a href="https://www.moss.cn/models/moss-ttsd"><img src="https://img.shields.io/badge/%E6%A8%A1%E6%80%9D%E6%99%BA%E8%83%BD-Website-blue?logo=internet-explorer" alt="模思智能 Website"></a>
+    <a href="https://platform.moss.cn/docs/scenarios/dialogue"><img src="https://img.shields.io/badge/MOSS%20API-Docs-00A3FF?logo=fastapi" alt="MOSS API Docs"></a>
+    <a href="https://arxiv.org/abs/2603.19739"><img src="https://img.shields.io/badge/Paper-2603.19739-red" alt="paper"></a>
     <a href="https://huggingface.co/spaces/OpenMOSS-Team/MOSS-TTSD"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-blue" alt="Hugging Face Spaces"></a>
     <a href="https://github.com/"><img src="https://img.shields.io/badge/Python-3.10+-orange" alt="version"></a>
     <a href="https://github.com/OpenMOSS/MOSS-TTSD"><img src="https://img.shields.io/badge/PyTorch-2.0+-brightgreen" alt="python"></a>
@@ -23,7 +24,7 @@
 ## 概述
 
 MOSS-TTSD（text to spoken dialogue）是一个开源的中英双语口语对话合成模型，可以将包含两位说话人的对话脚本转换为自然、富有表现力的对话语音。MOSS-TTSD支持双说话人零样本音色克隆与长时间单段语音生成，非常适合播客，访谈，聊天等对话场景。
-详细模型介绍与演示请见我们的[中文博客](https://www.open-moss.com/cn/moss-ttsd/)和[Blog-en](https://www.open-moss.com/en/moss-ttsd/)。模型权重在 [Hugging Face](https://huggingface.co/OpenMOSS-Team/MOSS-TTSD-v0.7) 提供，并可在 [Spaces 演示](https://huggingface.co/spaces/OpenMOSS-Team/MOSS-TTSD) 在线体验。
+详细模型介绍与演示请见我们的[官网模型页](https://www.moss.cn/models/moss-ttsd)与 [MOSS API 文档](https://platform.moss.cn/docs/scenarios/dialogue)。模型权重在 [Hugging Face](https://huggingface.co/OpenMOSS-Team/MOSS-TTSD-v0.7) 提供，并可在 [Spaces 演示](https://huggingface.co/spaces/OpenMOSS-Team/MOSS-TTSD) 在线体验。
 
 ## 亮点
 
@@ -281,7 +282,7 @@ export OPENAI_API_KEY="your_openai_api_key"
 export OPENAI_API_BASE="your_openai_api_base"
 
 # 处理网页
-python podcast_generate.py "https://www.open-moss.com/cn/moss-ttsd/"
+python podcast_generate.py "https://www.moss.cn/models/moss-ttsd"
 
 # 处理 PDF 文件
 python podcast_generate.py "examples/Attention Is All You Need.pdf"
@@ -581,7 +582,7 @@ python inference_sglang_server.py --url http://localhost:30000 --jsonl examples/
 
 ## 演示
 
-更多演示请查看我们的博客页面：https://www.open-moss.com/cn/moss-ttsd/
+更多演示请查看我们的官网页面：https://www.moss.cn/models/moss-ttsd
 
 ## 局限性
 
