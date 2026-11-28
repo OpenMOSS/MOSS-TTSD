@@ -6,8 +6,9 @@
     <img src="asset/OpenMOSS_Logo.svg" alt="OpenMOSS Logo" width="300">
     <p>
     </p>
-    <a href="https://www.open-moss.com/en/moss-ttsd/"><img src="https://img.shields.io/badge/Blog-Read%20More-green" alt="blog"></a>
-    <a href="https://www.open-moss.com/en/moss-ttsd/"><img src="https://img.shields.io/badge/Paper-Coming%20Soon-orange" alt="paper"></a>
+    <a href="https://www.moss-ai.com/models/moss-ttsd"><img src="https://img.shields.io/badge/MOSS%20AI-Website-blue?logo=internet-explorer" alt="MOSS AI Website"></a>
+    <a href="https://platform.moss.cn/en/docs/scenarios/dialogue"><img src="https://img.shields.io/badge/MOSS%20API-Docs-00A3FF?logo=fastapi" alt="MOSS API Docs"></a>
+    <a href="https://arxiv.org/abs/2603.19739"><img src="https://img.shields.io/badge/Paper-2603.19739-red" alt="paper"></a>
     <a href="https://huggingface.co/spaces/OpenMOSS-Team/MOSS-TTSD"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-blue" alt="Hugging Face Spaces"></a>
     <a href="https://github.com/"><img src="https://img.shields.io/badge/Python-3.10+-orange" alt="version"></a>
     <a href="https://github.com/OpenMOSS/MOSS-TTSD"><img src="https://img.shields.io/badge/PyTorch-2.0+-brightgreen" alt="python"></a>
@@ -25,7 +26,7 @@
 MOSS-TTSD (text to spoken dialogue) is an open-source bilingual spoken dialogue synthesis model that supports both Chinese and English.
 It can transform dialogue scripts between two speakers into natural, expressive conversational speech.
 MOSS-TTSD supports voice cloning and long single-session speech generation, making it ideal for AI podcast production, interviews, and chats.
-For detailed information about the model and demos, please refer to our [Blog-en](https://www.open-moss.com/en/moss-ttsd/) and [中文博客](https://www.open-moss.com/cn/moss-ttsd/). You can also find the model on [Hugging Face](https://huggingface.co/OpenMOSS-Team/MOSS-TTSD-v0.7) and try it out in the [Spaces demo](https://huggingface.co/spaces/OpenMOSS-Team/MOSS-TTSD).
+For detailed information about the model and demos, please refer to our [Website](https://www.moss-ai.com/models/moss-ttsd) and [MOSS API Docs](https://platform.moss.cn/en/docs/scenarios/dialogue). You can also find the model on [Hugging Face](https://huggingface.co/OpenMOSS-Team/MOSS-TTSD-v0.7) and try it out in the [Spaces demo](https://huggingface.co/spaces/OpenMOSS-Team/MOSS-TTSD).
 
 ## Highlights
 
@@ -278,7 +279,7 @@ export OPENAI_API_KEY="your_openai_api_key"
 export OPENAI_API_BASE="your_openai_api_base"
 
 # Process web article
-python podcast_generate.py "https://www.open-moss.com/cn/moss-ttsd/"
+python podcast_generate.py "https://www.moss-ai.com/models/moss-ttsd"
 
 # Process PDF file
 python podcast_generate.py "examples/Attention Is All You Need.pdf"
@@ -581,7 +582,7 @@ Additionally, you can modify and set specific sampling parameters in the `infere
 
 ## Demos
 
-See our blog for more demos at https://www.open-moss.com/en/moss-ttsd/
+See our website for more demos at https://www.moss-ai.com/models/moss-ttsd
 
 ## Limitations
 
