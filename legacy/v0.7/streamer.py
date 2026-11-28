@@ -157,6 +157,13 @@ class AudioIteratorStreamer(BaseStreamer):
             return value
 
 
+def bounded_silence_duration(value):
+    duration = float(value)
+    if not 0 <= duration <= 10:
+        raise ValueError("silence_duration must be between 0 and 10 seconds")
+    return duration
+
+
 def streamer(
     batch_items,
     tokenizer,
@@ -166,8 +173,10 @@ def streamer(
     system_prompt,
     use_normalize=False,
     use_tqdm=False,
+    silence_duration=0,
 ):
     """Process a batch of data items and generate audio, return audio data and metadata"""
+    silence_duration = bounded_silence_duration(silence_duration)
     # Prepare batch data
     batch_size = len(batch_items)
     assert batch_size == 1, "Batch size must be 1 for streaming"
@@ -219,7 +228,9 @@ def streamer(
     for i, (text, prompt, audio_path) in enumerate(zip(texts, prompts, prompt_audios)):
         # Load audio data here
         audio_data = load_audio_data(audio_path) if audio_path else None
-        inputs = process_inputs(tokenizer, spt, prompt, text, device, audio_data)
+        inputs = process_inputs(
+            tokenizer, spt, prompt, text, device, silence_duration=silence_duration, audio_data=audio_data
+        )
         inputs = shifting_inputs(inputs, tokenizer)
         input_ids_list.append(inputs)
 
@@ -295,6 +306,12 @@ def main():
         help="Whether to show progress bar using tqdm (default: False)",
     )
 
+    parser.add_argument(
+        "--silence_duration",
+        type=bounded_silence_duration,
+        default=0,
+        help="Seconds of silence between the speech prompt and generated speech (0 to 10)",
+    )
     args = parser.parse_args()
 
     # Convert dtype string to torch dtype
@@ -357,6 +374,7 @@ def main():
         system_prompt=SYSTEM_PROMPT,
         use_normalize=args.use_normalize,
         use_tqdm=args.use_tqdm,
+        silence_duration=args.silence_duration,
     )
 
     # Save each FLAC chunk to disk
