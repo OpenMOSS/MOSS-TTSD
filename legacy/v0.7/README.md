@@ -1,20 +1,19 @@
 <div align="center">
-    <h1>
-    MOSS: Text to Spoken Dialogue Generation
-    </h1>
-    <p>
-    <img src="asset/OpenMOSS_Logo.svg" alt="OpenMOSS Logo" width="300">
-    <p>
-    </p>
+  <h1>MOSS-TTSD: Text to Spoken Dialogue Generation</h1>
+  <p>
+    <img src="asset/OpenMOSS_Logo.svg" alt="OpenMOSS Logo" width="300" />
+  </p>
+  <p>
     <a href="https://www.moss-ai.com/models/moss-ttsd"><img src="https://img.shields.io/badge/MOSS%20AI-Website-blue?logo=internet-explorer" alt="MOSS AI Website"></a>
     <a href="https://platform.moss.cn/en/docs/scenarios/dialogue"><img src="https://img.shields.io/badge/MOSS%20API-Docs-00A3FF?logo=fastapi" alt="MOSS API Docs"></a>
     <a href="https://arxiv.org/abs/2603.19739"><img src="https://img.shields.io/badge/Paper-2603.19739-red" alt="paper"></a>
     <a href="https://huggingface.co/spaces/OpenMOSS-Team/MOSS-TTSD"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-blue" alt="Hugging Face Spaces"></a>
     <a href="https://github.com/"><img src="https://img.shields.io/badge/Python-3.10+-orange" alt="version"></a>
     <a href="https://github.com/OpenMOSS/MOSS-TTSD"><img src="https://img.shields.io/badge/PyTorch-2.0+-brightgreen" alt="python"></a>
-    <a href="https://github.com/OpenMOSS/MOSS-TTSD"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="mit"></a>
+    <a href="https://github.com/OpenMOSS/MOSS-TTSD"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="Apache 2.0 license"></a>
     <br>
-    <a href="https://huggingface.co/OpenMOSS-Team/MOSS-TTSD-v0.7"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20MOSS%20TTSD%20-v0.7-yellow" alt="MOSS-TTSD-v0.5"></a>
+    <a href="https://huggingface.co/OpenMOSS-Team/MOSS-TTSD-v0.7"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20MOSS--TTSD-v0.7-yellow" alt="MOSS-TTSD-v0.7"></a>
+  </p>
 </div>
 
 # MOSS-TTSD 🪐
